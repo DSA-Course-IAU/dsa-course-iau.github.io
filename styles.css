@@ -142,10 +142,65 @@ h1 span { color:#777672; }
   .nav-icon { display:none; }
   .main-content { margin:0; padding:22px 22px 25px; }
   .topline { font-size:8px; }
-  .hero { min-height:auto; grid-template-columns:1fr; gap:0; padding:55px 0 25px; }
-  .hero-copy { padding-bottom:0; }
-  h1 { font-size:clamp(44px,11vw,72px); }
- .brain-stage { width:min(74vw,280px); justify-self:center; margin:28px auto 0; }
+ .hero {
+    min-height: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 38px 0 25px;
+}
+
+.hero-copy {
+    display: contents;
+}
+
+.hero-copy h1 {
+    grid-row: 1;
+    text-align: center;
+}
+
+.hero-meta {
+    grid-row: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 0;
+}
+
+.hero-meta .instructor {
+    order: 1;
+    margin: 0;
+}
+
+.hero-meta .semester {
+    order: 2;
+    margin: 0;
+    text-align: right;
+}
+
+.hero-divider {
+    display: none;
+}
+
+.brain-stage {
+    grid-row: 3;
+    width: min(76%, 300px);
+    justify-self: center;
+    margin: 0 auto;
+}
+
+.intro {
+    grid-row: 4;
+    max-width: 100%;
+    text-align: center;
+}
+
+.explore-link {
+    grid-row: 5;
+    justify-self: center;
+    margin-top: 4px;
+}
   .closing-line { position:relative; left:auto; right:auto; bottom:auto; margin:8px 0 4px; }
 }
 @media (max-width: 430px) {
