@@ -140,7 +140,7 @@ h1 span { color:#777672; }
   .nav-link { flex:0 0 auto; }
   .nav-link { padding:10px 9px; white-space:nowrap; font-size:10px; gap:0; }
   .nav-icon { display:none; }
-  .main-content { margin:0; padding:22px 22px 25px; }
+  .main-content { margin:0; padding:22px 22px 25px; main-height: auto; }
   .topline { font-size:8px; }
  .hero {
     min-height: auto;
