@@ -207,7 +207,7 @@ h1 span { color:#777672; }
   .sidebar { margin:8px; gap:7px; }
   .brand-name { display:none; }
   .nav-link { font-size:9px; padding:9px 7px; }
-  .main-content { padding:17px 17px 22px; }
+  .main-content { padding:17px 17px 0; }
   .topline-right { display:none; }
   .semester { font-size:19px; }
   .instructor { font-size:15px; }
