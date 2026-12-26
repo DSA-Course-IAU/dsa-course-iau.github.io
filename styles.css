@@ -140,14 +140,14 @@ h1 span { color:#777672; }
   .nav-link { flex:0 0 auto; }
   .nav-link { padding:10px 9px; white-space:nowrap; font-size:10px; gap:0; }
   .nav-icon { display:none; }
-  .main-content { margin:0; padding:22px 22px 25px; main-height: auto; }
+  .main-content { margin:0; padding:22px 22px 25px; min-height: auto; }
   .topline { font-size:8px; }
  .hero {
     min-height: auto;
     display: grid;
     grid-template-columns: 1fr;
     gap: 18px;
-    padding: 38px 0 25px;
+    padding: 38px 0 0;
 }
 
 .hero-copy {
@@ -201,7 +201,7 @@ h1 span { color:#777672; }
     justify-self: center;
     margin-top: 4px;
 }
-  .closing-line { position:relative; left:auto; right:auto; bottom:auto; margin:8px 0 4px; }
+  .closing-line { position:relative; left:auto; right:auto; bottom:auto; margin:8px 0 0; }
 }
 @media (max-width: 430px) {
   .sidebar { margin:8px; gap:7px; }
